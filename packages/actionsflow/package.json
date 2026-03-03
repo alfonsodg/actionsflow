@@ -36,7 +36,7 @@
   "homepage": "https://actionsflow.github.io",
   "author": "Owen Young",
   "dependencies": {
-    "@actions/github": "^4.0.0",
+    "@actions/github": "^9.0.0",
     "@actionsflow/trigger-aws_sns": "^1.0.0",
     "@actionsflow/trigger-google_form": "^1.0.0",
     "@actionsflow/trigger-npm": "^1.0.0",
@@ -47,7 +47,7 @@
     "@actionsflow/trigger-twitter": "^1.0.0",
     "@actionsflow/trigger-typeform": "^1.0.0",
     "@babel/polyfill": "^7.11.5",
-    "@octokit/core": "^3.1.2",
+    "@octokit/core": "^7.0.6",
     "@types/fs-extra": "^9.0.1",
     "@types/imap-simple": "^4.2.3",
     "@types/js-yaml": "^3.12.5",
@@ -68,10 +68,10 @@
     "lodash.get": "^4.4.2",
     "loglevel": "^1.6.8",
     "mailparser": "^3.0.0",
-    "package-json": "^6.5.0",
+    "package-json": "^10.0.1",
     "resolve-cwd": "^3.0.0",
     "semver": "^7.3.2",
-    "update-notifier": "^4.1.0",
+    "update-notifier": "^7.3.1",
     "yargs": "^15.4.1"
   },
   "gitHead": "5354ce92742b20e721fb899516bf376702872ed2"
