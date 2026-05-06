@@ -67,7 +67,7 @@
     "lodash.clonedeep": "^4.5.0",
     "lodash.get": "^4.4.2",
     "loglevel": "^1.6.8",
-    "mailparser": "^3.0.0",
+    "mailparser": "^3.9.3",
     "package-json": "^6.5.0",
     "resolve-cwd": "^3.0.0",
     "semver": "^7.3.2",
